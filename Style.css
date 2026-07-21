@@ -5,13 +5,13 @@
     font-family:Arial, Helvetica, sans-serif;
 }
 
-/* ---------- HEADER ---------- */
+
 
 header{
     width:100%;
 }
 
-/* ---------- TOP HEADER ---------- */
+
 
 .top-header{
 
@@ -32,8 +32,6 @@ header{
 }
 
 
-/* ---------- MAIN HEADER ---------- */
-
 .main-header{
 
     width:100%;
@@ -44,7 +42,6 @@ header{
     align-items:center;
 }
 
-/* ---------- LOGO ---------- */
 
 .logo-section{
     width:340px;
@@ -69,7 +66,7 @@ header{
     transform:skewX(-25deg);
 }
 
-/* Logo Image */
+
 
 .logo{
     width:220px;
@@ -208,6 +205,7 @@ nav a{
     display:flex;
     justify-content:center;
     align-items:center;
+
     
 }
 .features{
@@ -265,6 +263,88 @@ nav a{
     margin-right: 90px;
     margin-top: 20px;
 }
+.block{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+
+}
+.home2{
+    position: relative;
+    width: 1000px;
+
+}
+.img1{
+    width: 220px;
+    border-radius: 20px;
+    position: absolute;
+    top: 200px;
+    left: 70px;
+}
+.img2{
+    width: 280px;
+    position: absolute;
+    top: 200px;
+    right:420px;
+    border-radius: 20px;
+}
+.img3{
+    width: 220px;
+    position: absolute;
+    top: 430px;
+    right: 710px;
+    border-radius: 20px;
+}
+.side{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 700px;
+    margin-top: 200px;
+   
+}
+.side h4{
+    color: #1155ee;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.side h2{
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.side p{
+    font-size: 15px;
+    color: #666;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+.side ul{
+    list-style:square;
+    padding-left: 30px;
+   
+}
+.side li{
+    margin-bottom: 15px;
+    font-size: 20px;
+
+}
+.bttn{
+    width: 100px;
+    height:50px;
+    border:#1155ee;
+    border-radius:30px;
+    background:#1155ee;
+    color:#f7f8fb;
+    font-size:15px;
+    cursor:pointer;
+    margin-right: 90px;
+    margin-top: 20px;
+}
+
 
 footer{
     background: #1155ee;
